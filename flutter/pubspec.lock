@@ -109,10 +109,10 @@ packages:
     dependency: "direct main"
     description:
       name: bceao_pispi_app
-      sha256: "871c4aa0d63b2dba99c575d5867bc9a51a477b4f5d249d5853dd3979a7ef8887"
+      sha256: "62c38c6cc19d71e6786302604050aa24f00e8df5f85abb84ae3ec5a2358f69e9"
       url: "https://pub.dev"
     source: hosted
-    version: "2.3.0"
+    version: "2.4.0"
   bidi:
     dependency: transitive
     description:
