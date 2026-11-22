@@ -77,6 +77,10 @@ class PiSpiLauncher {
         // Laisse l'utilisateur changer de thème dans le SDK même si un
         // thème est imposé à l'ouverture.
         canChangeTheme: true,
+        //
+        aideLink: "https://www.google.com/",
+        cguLink: "https://www.google.com/",
+        pocLink: "https://www.google.com/",
       ),
       identification: PiSpiIdentificationConfig(
         // Demandé par le SDK avant chaque action sensible.
